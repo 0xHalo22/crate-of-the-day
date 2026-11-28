@@ -1,5 +1,4 @@
 [
-  "fnox",
   "aws-sdk-codedeploy",
   "ic-storage",
   "ic-logging-stable",
@@ -28,5 +27,6 @@
   "geiserx_ts_peercapability",
   "gpui-table-core",
   "aocl-sparse",
-  "eoka-cli"
+  "eoka-cli",
+  "egraph-core"
 ]

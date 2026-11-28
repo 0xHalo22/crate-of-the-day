@@ -1,19 +1,19 @@
-# crate of the day — 2026-11-27
+# crate of the day — 2026-11-28
 
-## [`eoka-cli`](https://crates.io/crates/eoka-cli) `v0.26.3`
+## [`egraph-core`](https://crates.io/crates/egraph-core) `v6.0.0-beta.4`
 
-> Browser automation CLI for AI agents and pentesting
+> Core zero-copy CSR graph, layout, and Riemannian geometry primitives for egraph-rs
 
 | | |
 |---|---|
-| **downloads** | 854 (618 in the last 90 days) |
-| **last updated** | 2026-11-27 |
-| **docs** | https://docs.rs/eoka-cli |
-| **repository** | https://github.com/shrimp-software/eoka-tools |
+| **downloads** | 134 (134 in the last 90 days) |
+| **last updated** | 2026-11-28 |
+| **docs** | https://docs.rs/egraph-core |
+| **repository** | https://github.com/likr/egraph-rs |
 
 ```toml
 [dependencies]
-eoka-cli = "0.26.3"
+egraph-core = "6.0.0-beta.4"
 ```
 
-_picked at 2026-11-27T22:36:07+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-11-28T21:38:04+00:00 from the crates.io `recent-updates` feed_
