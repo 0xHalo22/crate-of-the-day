@@ -1,5 +1,4 @@
 [
-  "aws-sdk-codedeploy",
   "ic-storage",
   "ic-logging-stable",
   "rship-entities-outputs",
@@ -28,5 +27,6 @@
   "gpui-table-core",
   "aocl-sparse",
   "eoka-cli",
-  "egraph-core"
+  "egraph-core",
+  "bern-target-api"
 ]
