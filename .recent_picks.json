@@ -1,5 +1,4 @@
 [
-  "ic-storage",
   "ic-logging-stable",
   "rship-entities-outputs",
   "ikigai-jsonld",
@@ -28,5 +27,6 @@
   "aocl-sparse",
   "eoka-cli",
   "egraph-core",
-  "bern-target-api"
+  "bern-target-api",
+  "litz-esp32s3"
 ]
