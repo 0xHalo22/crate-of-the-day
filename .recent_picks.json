@@ -1,5 +1,4 @@
 [
-  "ic-logging-stable",
   "rship-entities-outputs",
   "ikigai-jsonld",
   "a7n-ipc",
@@ -28,5 +27,6 @@
   "eoka-cli",
   "egraph-core",
   "bern-target-api",
-  "litz-esp32s3"
+  "litz-esp32s3",
+  "reallyme-platform"
 ]
