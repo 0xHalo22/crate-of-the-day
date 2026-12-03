@@ -1,5 +1,4 @@
 [
-  "rship-entities-outputs",
   "ikigai-jsonld",
   "a7n-ipc",
   "kui-core",
@@ -28,5 +27,6 @@
   "egraph-core",
   "bern-target-api",
   "litz-esp32s3",
-  "reallyme-platform"
+  "reallyme-platform",
+  "rmut-egui"
 ]
