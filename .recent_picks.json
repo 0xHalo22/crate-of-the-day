@@ -1,5 +1,4 @@
 [
-  "ikigai-jsonld",
   "a7n-ipc",
   "kui-core",
   "bamboo-storage",
@@ -28,5 +27,6 @@
   "bern-target-api",
   "litz-esp32s3",
   "reallyme-platform",
-  "rmut-egui"
+  "rmut-egui",
+  "ifc-lite-core"
 ]

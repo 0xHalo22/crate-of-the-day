@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-03
+# crate of the day — 2026-12-04
 
-## [`rmut-egui`](https://crates.io/crates/rmut-egui) `v2.27.1`
+## [`ifc-lite-core`](https://crates.io/crates/ifc-lite-core) `v32.0.0`
 
-> rmut in a native window: the fast, keyboard-first mail client with the mouse, menus, inline images and an embedded Neovim
+> High-performance IFC/STEP parser for building data
 
 | | |
 |---|---|
-| **downloads** | 607 (515 in the last 90 days) |
-| **last updated** | 2026-12-03 |
-| **docs** | https://docs.rs/rmut-egui |
-| **repository** | https://github.com/jaroslavpachola/rmut |
+| **downloads** | 65,940 (58,698 in the last 90 days) |
+| **last updated** | 2026-12-04 |
+| **docs** | https://docs.rs/ifc-lite-core |
+| **repository** | https://github.com/LTplus-AG/ifc-lite |
 
 ```toml
 [dependencies]
-rmut-egui = "2.27.1"
+ifc-lite-core = "32.0.0"
 ```
 
-_picked at 2026-12-03T16:24:08+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-04T21:54:26+00:00 from the crates.io `recent-updates` feed_
