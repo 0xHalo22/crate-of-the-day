@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-04
+# crate of the day — 2026-12-05
 
-## [`ifc-lite-core`](https://crates.io/crates/ifc-lite-core) `v32.0.0`
+## [`dekopon-brokerd`](https://crates.io/crates/dekopon-brokerd) `v0.107.0`
 
-> High-performance IFC/STEP parser for building data
+> Authenticated local Unix broker service for Dekopon provider execution
 
 | | |
 |---|---|
-| **downloads** | 65,940 (58,698 in the last 90 days) |
-| **last updated** | 2026-12-04 |
-| **docs** | https://docs.rs/ifc-lite-core |
-| **repository** | https://github.com/LTplus-AG/ifc-lite |
+| **downloads** | 1,749 (1,568 in the last 90 days) |
+| **last updated** | 2026-12-05 |
+| **docs** | https://docs.rs/dekopon-brokerd |
+| **repository** | https://github.com/dekopon-agents/dekopon |
 
 ```toml
 [dependencies]
-ifc-lite-core = "32.0.0"
+dekopon-brokerd = "0.107.0"
 ```
 
-_picked at 2026-12-04T21:54:26+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-05T21:49:21+00:00 from the crates.io `recent-updates` feed_

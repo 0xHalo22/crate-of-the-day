@@ -1,5 +1,4 @@
 [
-  "a7n-ipc",
   "kui-core",
   "bamboo-storage",
   "cadaclysm-sdk",
@@ -28,5 +27,6 @@
   "litz-esp32s3",
   "reallyme-platform",
   "rmut-egui",
-  "ifc-lite-core"
+  "ifc-lite-core",
+  "dekopon-brokerd"
 ]
