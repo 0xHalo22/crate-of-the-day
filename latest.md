@@ -1,19 +1,20 @@
-# crate of the day — 2026-12-05
+# crate of the day — 2026-12-06
 
-## [`dekopon-brokerd`](https://crates.io/crates/dekopon-brokerd) `v0.107.0`
+## [`disarm`](https://crates.io/crates/disarm) `v0.22.0`
 
-> Authenticated local Unix broker service for Dekopon provider execution
+> Unicode canonicalization and TR39 visual confusable analysis: building blocks for text-security pipelines (homoglyph/bidi/zalgo handling) plus standards-based phonetic transliteration
 
 | | |
 |---|---|
-| **downloads** | 1,749 (1,568 in the last 90 days) |
-| **last updated** | 2026-12-05 |
-| **docs** | https://docs.rs/dekopon-brokerd |
-| **repository** | https://github.com/dekopon-agents/dekopon |
+| **downloads** | 926 (383 in the last 90 days) |
+| **last updated** | 2026-12-06 |
+| **docs** | https://docs.rs/disarm |
+| **repository** | https://github.com/raeq/disarm |
+| **homepage** | https://disarm.dev |
 
 ```toml
 [dependencies]
-dekopon-brokerd = "0.107.0"
+disarm = "0.22.0"
 ```
 
-_picked at 2026-12-05T21:49:21+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-06T21:43:44+00:00 from the crates.io `recent-updates` feed_

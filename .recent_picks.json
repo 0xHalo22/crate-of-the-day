@@ -1,5 +1,4 @@
 [
-  "kui-core",
   "bamboo-storage",
   "cadaclysm-sdk",
   "laputa-hi-lite",
@@ -28,5 +27,6 @@
   "reallyme-platform",
   "rmut-egui",
   "ifc-lite-core",
-  "dekopon-brokerd"
+  "dekopon-brokerd",
+  "disarm"
 ]
