@@ -1,20 +1,19 @@
-# crate of the day — 2026-12-06
+# crate of the day — 2026-12-08
 
-## [`disarm`](https://crates.io/crates/disarm) `v0.22.0`
+## [`vta-webvh`](https://crates.io/crates/vta-webvh) `v0.57.0`
 
-> Unicode canonicalization and TR39 visual confusable analysis: building blocks for text-security pipelines (homoglyph/bidi/zalgo handling) plus standards-based phonetic transliteration
+> WebVH hosting infrastructure for the VTA — the local did:webvh DID-record and hosting-server store
 
 | | |
 |---|---|
-| **downloads** | 926 (383 in the last 90 days) |
-| **last updated** | 2026-12-06 |
-| **docs** | https://docs.rs/disarm |
-| **repository** | https://github.com/raeq/disarm |
-| **homepage** | https://disarm.dev |
+| **downloads** | 11,455 (8,692 in the last 90 days) |
+| **last updated** | 2026-12-08 |
+| **docs** | https://docs.rs/vta-webvh |
+| **repository** | https://github.com/OpenVTC/verifiable-trust-infrastructure |
 
 ```toml
 [dependencies]
-disarm = "0.22.0"
+vta-webvh = "0.57.0"
 ```
 
-_picked at 2026-12-06T21:43:44+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-08T03:26:08+00:00 from the crates.io `recent-updates` feed_

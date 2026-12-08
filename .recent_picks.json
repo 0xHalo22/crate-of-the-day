@@ -1,5 +1,4 @@
 [
-  "bamboo-storage",
   "cadaclysm-sdk",
   "laputa-hi-lite",
   "edi-energy",
@@ -28,5 +27,6 @@
   "rmut-egui",
   "ifc-lite-core",
   "dekopon-brokerd",
-  "disarm"
+  "disarm",
+  "vta-webvh"
 ]
