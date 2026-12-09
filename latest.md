@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-08
+# crate of the day — 2026-12-09
 
-## [`vta-webvh`](https://crates.io/crates/vta-webvh) `v0.57.0`
+## [`sealwax-cli`](https://crates.io/crates/sealwax-cli) `v0.14.1`
 
-> WebVH hosting infrastructure for the VTA — the local did:webvh DID-record and hosting-server store
+> Command-line tool of sealwax: inspect documents, survey a corpus.
 
 | | |
 |---|---|
-| **downloads** | 11,455 (8,692 in the last 90 days) |
-| **last updated** | 2026-12-08 |
-| **docs** | https://docs.rs/vta-webvh |
-| **repository** | https://github.com/OpenVTC/verifiable-trust-infrastructure |
+| **downloads** | 123 (120 in the last 90 days) |
+| **last updated** | 2026-12-09 |
+| **docs** | https://docs.rs/sealwax-cli |
+| **repository** | https://github.com/sealwax/sealwax |
 
 ```toml
 [dependencies]
-vta-webvh = "0.57.0"
+sealwax-cli = "0.14.1"
 ```
 
-_picked at 2026-12-08T03:26:08+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-09T00:36:13+00:00 from the crates.io `recent-updates` feed_

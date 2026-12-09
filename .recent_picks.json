@@ -1,5 +1,4 @@
 [
-  "cadaclysm-sdk",
   "laputa-hi-lite",
   "edi-energy",
   "graphile_worker_postgres_tls",
@@ -28,5 +27,6 @@
   "ifc-lite-core",
   "dekopon-brokerd",
   "disarm",
-  "vta-webvh"
+  "vta-webvh",
+  "sealwax-cli"
 ]
