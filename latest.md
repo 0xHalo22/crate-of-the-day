@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-09
+# crate of the day — 2026-12-10
 
-## [`sealwax-cli`](https://crates.io/crates/sealwax-cli) `v0.14.1`
+## [`tsrs_ast`](https://crates.io/crates/tsrs_ast) `v7.1.0-rc.3`
 
-> Command-line tool of sealwax: inspect documents, survey a corpus.
+> TypeScript abstract syntax tree for tsrs
 
 | | |
 |---|---|
-| **downloads** | 123 (120 in the last 90 days) |
-| **last updated** | 2026-12-09 |
-| **docs** | https://docs.rs/sealwax-cli |
-| **repository** | https://github.com/sealwax/sealwax |
+| **downloads** | 14,914 (14,914 in the last 90 days) |
+| **last updated** | 2026-12-10 |
+| **docs** | https://docs.rs/tsrs_ast |
+| **repository** | https://github.com/oxc-project/tsrs |
 
 ```toml
 [dependencies]
-sealwax-cli = "0.14.1"
+tsrs_ast = "7.1.0-rc.3"
 ```
 
-_picked at 2026-12-09T00:36:13+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-10T04:58:36+00:00 from the crates.io `recent-updates` feed_

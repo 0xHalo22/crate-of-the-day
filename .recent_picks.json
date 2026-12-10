@@ -1,5 +1,4 @@
 [
-  "laputa-hi-lite",
   "edi-energy",
   "graphile_worker_postgres_tls",
   "rerun-cli",
@@ -28,5 +27,6 @@
   "dekopon-brokerd",
   "disarm",
   "vta-webvh",
-  "sealwax-cli"
+  "sealwax-cli",
+  "tsrs_ast"
 ]
