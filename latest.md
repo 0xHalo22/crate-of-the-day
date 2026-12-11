@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-10
+# crate of the day — 2026-12-11
 
-## [`tsrs_ast`](https://crates.io/crates/tsrs_ast) `v7.1.0-rc.3`
+## [`tairitsu-ssr`](https://crates.io/crates/tairitsu-ssr) `v0.6.4`
 
-> TypeScript abstract syntax tree for tsrs
+> Server-Side Rendering engine for Tairitsu WASM components
 
 | | |
 |---|---|
-| **downloads** | 14,914 (14,914 in the last 90 days) |
-| **last updated** | 2026-12-10 |
-| **docs** | https://docs.rs/tsrs_ast |
-| **repository** | https://github.com/oxc-project/tsrs |
+| **downloads** | 1,640 (256 in the last 90 days) |
+| **last updated** | 2026-12-11 |
+| **docs** | https://docs.rs/tairitsu-ssr |
+| **repository** | https://github.com/celestia-island/tairitsu |
 
 ```toml
 [dependencies]
-tsrs_ast = "7.1.0-rc.3"
+tairitsu-ssr = "0.6.4"
 ```
 
-_picked at 2026-12-10T04:58:36+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-11T07:02:08+00:00 from the crates.io `recent-updates` feed_

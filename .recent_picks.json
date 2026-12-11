@@ -1,5 +1,4 @@
 [
-  "edi-energy",
   "graphile_worker_postgres_tls",
   "rerun-cli",
   "process-fun",
@@ -28,5 +27,6 @@
   "disarm",
   "vta-webvh",
   "sealwax-cli",
-  "tsrs_ast"
+  "tsrs_ast",
+  "tairitsu-ssr"
 ]
