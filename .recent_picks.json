@@ -1,5 +1,4 @@
 [
-  "graphile_worker_postgres_tls",
   "rerun-cli",
   "process-fun",
   "zlink-idl",
@@ -28,5 +27,6 @@
   "vta-webvh",
   "sealwax-cli",
   "tsrs_ast",
-  "tairitsu-ssr"
+  "tairitsu-ssr",
+  "pb-mapper-protocol"
 ]

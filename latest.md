@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-11
+# crate of the day — 2026-12-12
 
-## [`tairitsu-ssr`](https://crates.io/crates/tairitsu-ssr) `v0.6.4`
+## [`pb-mapper-protocol`](https://crates.io/crates/pb-mapper-protocol) `v0.19.0`
 
-> Server-Side Rendering engine for Tairitsu WASM components
+> Message framing and authenticated sessions for pb-mapper
 
 | | |
 |---|---|
-| **downloads** | 1,640 (256 in the last 90 days) |
-| **last updated** | 2026-12-11 |
-| **docs** | https://docs.rs/tairitsu-ssr |
-| **repository** | https://github.com/celestia-island/tairitsu |
+| **downloads** | 1,048 (989 in the last 90 days) |
+| **last updated** | 2026-12-12 |
+| **docs** | https://docs.rs/pb-mapper-protocol |
+| **repository** | https://github.com/acking-you/pb-mapper |
 
 ```toml
 [dependencies]
-tairitsu-ssr = "0.6.4"
+pb-mapper-protocol = "0.19.0"
 ```
 
-_picked at 2026-12-11T07:02:08+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-12T06:59:37+00:00 from the crates.io `recent-updates` feed_
