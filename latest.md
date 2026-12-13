@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-12
+# crate of the day — 2026-12-13
 
-## [`pb-mapper-protocol`](https://crates.io/crates/pb-mapper-protocol) `v0.19.0`
+## [`cortexkit-usage-steps`](https://crates.io/crates/cortexkit-usage-steps) `v0.2.11`
 
-> Message framing and authenticated sessions for pb-mapper
+> Wire contract, vectors and a last-row-wins helper for the CortexKit live usage step feed (usage.steps.subscribe and usage.steps.read).
 
 | | |
 |---|---|
-| **downloads** | 1,048 (989 in the last 90 days) |
-| **last updated** | 2026-12-12 |
-| **docs** | https://docs.rs/pb-mapper-protocol |
-| **repository** | https://github.com/acking-you/pb-mapper |
+| **downloads** | 2,773 (2,773 in the last 90 days) |
+| **last updated** | 2026-12-13 |
+| **docs** | https://docs.rs/cortexkit-usage-steps |
+| **repository** | https://github.com/cortexkit/commons |
 
 ```toml
 [dependencies]
-pb-mapper-protocol = "0.19.0"
+cortexkit-usage-steps = "0.2.11"
 ```
 
-_picked at 2026-12-12T06:59:37+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-13T05:33:10+00:00 from the crates.io `recent-updates` feed_

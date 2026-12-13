@@ -1,5 +1,4 @@
 [
-  "rerun-cli",
   "process-fun",
   "zlink-idl",
   "webfont-generator",
@@ -28,5 +27,6 @@
   "sealwax-cli",
   "tsrs_ast",
   "tairitsu-ssr",
-  "pb-mapper-protocol"
+  "pb-mapper-protocol",
+  "cortexkit-usage-steps"
 ]
