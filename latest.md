@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-13
+# crate of the day — 2026-12-14
 
-## [`cortexkit-usage-steps`](https://crates.io/crates/cortexkit-usage-steps) `v0.2.11`
+## [`aether-agent-core`](https://crates.io/crates/aether-agent-core) `v0.10.11`
 
-> Wire contract, vectors and a last-row-wins helper for the CortexKit live usage step feed (usage.steps.subscribe and usage.steps.read).
+> A minimal Rust library for building AI agents with MCP tool integration
 
 | | |
 |---|---|
-| **downloads** | 2,773 (2,773 in the last 90 days) |
-| **last updated** | 2026-12-13 |
-| **docs** | https://docs.rs/cortexkit-usage-steps |
-| **repository** | https://github.com/cortexkit/commons |
+| **downloads** | 6,133 (2,412 in the last 90 days) |
+| **last updated** | 2026-12-14 |
+| **docs** | https://docs.rs/aether-agent-core |
+| **repository** | https://github.com/contextbridge/aether |
 
 ```toml
 [dependencies]
-cortexkit-usage-steps = "0.2.11"
+aether-agent-core = "0.10.11"
 ```
 
-_picked at 2026-12-13T05:33:10+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-14T04:55:06+00:00 from the crates.io `recent-updates` feed_

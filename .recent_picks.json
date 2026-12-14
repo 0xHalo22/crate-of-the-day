@@ -1,5 +1,4 @@
 [
-  "process-fun",
   "zlink-idl",
   "webfont-generator",
   "saorsa-gossip-pubsub",
@@ -28,5 +27,6 @@
   "tsrs_ast",
   "tairitsu-ssr",
   "pb-mapper-protocol",
-  "cortexkit-usage-steps"
+  "cortexkit-usage-steps",
+  "aether-agent-core"
 ]
