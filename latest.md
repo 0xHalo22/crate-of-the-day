@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-14
+# crate of the day — 2026-12-15
 
-## [`aether-agent-core`](https://crates.io/crates/aether-agent-core) `v0.10.11`
+## [`euv-performance`](https://crates.io/crates/euv-performance) `v0.73.10`
 
-> A minimal Rust library for building AI agents with MCP tool integration
+> Reproducible CPU, layout, rasterization, and allocation benchmarks for the cross-platform euv runtime.
 
 | | |
 |---|---|
-| **downloads** | 6,133 (2,412 in the last 90 days) |
-| **last updated** | 2026-12-14 |
-| **docs** | https://docs.rs/aether-agent-core |
-| **repository** | https://github.com/contextbridge/aether |
+| **downloads** | 543 (543 in the last 90 days) |
+| **last updated** | 2026-12-15 |
+| **docs** | https://docs.rs/euv-performance |
+| **repository** | https://github.com/euv-dev/euv.git |
 
 ```toml
 [dependencies]
-aether-agent-core = "0.10.11"
+euv-performance = "0.73.10"
 ```
 
-_picked at 2026-12-14T04:55:06+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-15T11:17:16+00:00 from the crates.io `recent-updates` feed_

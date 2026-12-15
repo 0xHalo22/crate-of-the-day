@@ -1,5 +1,4 @@
 [
-  "zlink-idl",
   "webfont-generator",
   "saorsa-gossip-pubsub",
   "cargo",
@@ -28,5 +27,6 @@
   "tairitsu-ssr",
   "pb-mapper-protocol",
   "cortexkit-usage-steps",
-  "aether-agent-core"
+  "aether-agent-core",
+  "euv-performance"
 ]
