@@ -1,5 +1,4 @@
 [
-  "saorsa-gossip-pubsub",
   "cargo",
   "xmtr-release",
   "ossuary-sync",
@@ -28,5 +27,6 @@
   "cortexkit-usage-steps",
   "aether-agent-core",
   "euv-performance",
-  "bhc-core"
+  "bhc-core",
+  "sound-equalization-and-correction-system-rust-api"
 ]
