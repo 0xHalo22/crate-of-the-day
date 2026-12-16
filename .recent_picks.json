@@ -1,5 +1,4 @@
 [
-  "webfont-generator",
   "saorsa-gossip-pubsub",
   "cargo",
   "xmtr-release",
@@ -28,5 +27,6 @@
   "pb-mapper-protocol",
   "cortexkit-usage-steps",
   "aether-agent-core",
-  "euv-performance"
+  "euv-performance",
+  "bhc-core"
 ]

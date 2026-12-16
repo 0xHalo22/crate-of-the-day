@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-15
+# crate of the day — 2026-12-16
 
-## [`euv-performance`](https://crates.io/crates/euv-performance) `v0.73.10`
+## [`bhc-core`](https://crates.io/crates/bhc-core) `v0.2.35`
 
-> Reproducible CPU, layout, rasterization, and allocation benchmarks for the cross-platform euv runtime.
+> Core IR - typed, explicit intermediate representation for BHC
 
 | | |
 |---|---|
-| **downloads** | 543 (543 in the last 90 days) |
-| **last updated** | 2026-12-15 |
-| **docs** | https://docs.rs/euv-performance |
-| **repository** | https://github.com/euv-dev/euv.git |
+| **downloads** | 1,652 (658 in the last 90 days) |
+| **last updated** | 2026-12-16 |
+| **docs** | https://docs.rs/bhc-core |
+| **repository** | https://github.com/arcanist-sh/bhc |
 
 ```toml
 [dependencies]
-euv-performance = "0.73.10"
+bhc-core = "0.2.35"
 ```
 
-_picked at 2026-12-15T11:17:16+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-16T06:55:58+00:00 from the crates.io `recent-updates` feed_
