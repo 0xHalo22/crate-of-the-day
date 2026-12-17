@@ -1,5 +1,4 @@
 [
-  "cargo",
   "xmtr-release",
   "ossuary-sync",
   "optris-sdk",
@@ -28,5 +27,6 @@
   "aether-agent-core",
   "euv-performance",
   "bhc-core",
-  "sound-equalization-and-correction-system-rust-api"
+  "sound-equalization-and-correction-system-rust-api",
+  "scriber"
 ]
