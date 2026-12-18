@@ -1,20 +1,19 @@
-# crate of the day — 2026-12-17
+# crate of the day — 2026-12-18
 
-## [`scriber`](https://crates.io/crates/scriber) `v0.18.2`
+## [`shipshape-cli`](https://crates.io/crates/shipshape-cli) `v0.13.0`
 
-> Reusable library for indexing and querying local coding-agent sessions across 21 harnesses
+> Release & readiness coordinator: the AI-first Rust CLI behind the /shipshape-* skill family.
 
 | | |
 |---|---|
-| **downloads** | 227 (227 in the last 90 days) |
-| **last updated** | 2026-12-17 |
-| **docs** | https://utensils.io/scriber/ |
-| **repository** | https://github.com/utensils/scriber |
-| **homepage** | https://utensils.io/scriber/ |
+| **downloads** | 100 (51 in the last 90 days) |
+| **last updated** | 2026-12-18 |
+| **docs** | https://docs.rs/shipshape-cli |
+| **repository** | https://github.com/jarimustonen/ossctl |
 
 ```toml
 [dependencies]
-scriber = "0.18.2"
+shipshape-cli = "0.13.0"
 ```
 
-_picked at 2026-12-17T18:54:12+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-18T18:43:22+00:00 from the crates.io `recent-updates` feed_

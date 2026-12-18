@@ -1,5 +1,4 @@
 [
-  "xmtr-release",
   "ossuary-sync",
   "optris-sdk",
   "brokk-bifrost-semantic-packs",
@@ -28,5 +27,6 @@
   "euv-performance",
   "bhc-core",
   "sound-equalization-and-correction-system-rust-api",
-  "scriber"
+  "scriber",
+  "shipshape-cli"
 ]
