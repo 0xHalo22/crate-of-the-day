@@ -1,5 +1,4 @@
 [
-  "ossuary-sync",
   "optris-sdk",
   "brokk-bifrost-semantic-packs",
   "jmap-sharing-server",
@@ -28,5 +27,6 @@
   "bhc-core",
   "sound-equalization-and-correction-system-rust-api",
   "scriber",
-  "shipshape-cli"
+  "shipshape-cli",
+  "unity-asset-decode"
 ]

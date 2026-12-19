@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-18
+# crate of the day — 2026-12-19
 
-## [`shipshape-cli`](https://crates.io/crates/shipshape-cli) `v0.13.0`
+## [`unity-asset-decode`](https://crates.io/crates/unity-asset-decode) `v0.3.0`
 
-> Release & readiness coordinator: the AI-first Rust CLI behind the /shipshape-* skill family.
+> Media codecs for Unity assets (Texture2D, AudioClip/FSB5, Sprite, Mesh)
 
 | | |
 |---|---|
-| **downloads** | 100 (51 in the last 90 days) |
-| **last updated** | 2026-12-18 |
-| **docs** | https://docs.rs/shipshape-cli |
-| **repository** | https://github.com/jarimustonen/ossctl |
+| **downloads** | 1,340 (915 in the last 90 days) |
+| **last updated** | 2026-12-19 |
+| **docs** | https://docs.rs/unity-asset-decode |
+| **repository** | https://github.com/Latias94/unity-asset |
 
 ```toml
 [dependencies]
-shipshape-cli = "0.13.0"
+unity-asset-decode = "0.3.0"
 ```
 
-_picked at 2026-12-18T18:43:22+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-19T18:11:03+00:00 from the crates.io `recent-updates` feed_
