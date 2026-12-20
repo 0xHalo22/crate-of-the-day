@@ -1,5 +1,4 @@
 [
-  "optris-sdk",
   "brokk-bifrost-semantic-packs",
   "jmap-sharing-server",
   "zero-client",
@@ -28,5 +27,6 @@
   "sound-equalization-and-correction-system-rust-api",
   "scriber",
   "shipshape-cli",
-  "unity-asset-decode"
+  "unity-asset-decode",
+  "rsemu-dev-usb"
 ]

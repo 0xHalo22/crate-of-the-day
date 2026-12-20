@@ -1,19 +1,20 @@
-# crate of the day — 2026-12-19
+# crate of the day — 2026-12-20
 
-## [`unity-asset-decode`](https://crates.io/crates/unity-asset-decode) `v0.3.0`
+## [`rsemu-dev-usb`](https://crates.io/crates/rsemu-dev-usb) `v0.2.5`
 
-> Media codecs for Unity assets (Texture2D, AudioClip/FSB5, Sprite, Mesh)
+> USB host and device controllers and USB devices for the rsemu emulator
 
 | | |
 |---|---|
-| **downloads** | 1,340 (915 in the last 90 days) |
-| **last updated** | 2026-12-19 |
-| **docs** | https://docs.rs/unity-asset-decode |
-| **repository** | https://github.com/Latias94/unity-asset |
+| **downloads** | 2,029 (2,029 in the last 90 days) |
+| **last updated** | 2026-12-20 |
+| **docs** | https://docs.rs/rsemu-dev-usb |
+| **repository** | https://github.com/rsemu/rsemu-dev-usb |
+| **homepage** | https://github.com/rsemu/rsemu |
 
 ```toml
 [dependencies]
-unity-asset-decode = "0.3.0"
+rsemu-dev-usb = "0.2.5"
 ```
 
-_picked at 2026-12-19T18:11:03+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-20T18:13:44+00:00 from the crates.io `recent-updates` feed_
