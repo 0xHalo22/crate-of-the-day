@@ -1,5 +1,4 @@
 [
-  "brokk-bifrost-semantic-packs",
   "jmap-sharing-server",
   "zero-client",
   "tamias-driver",
@@ -28,5 +27,6 @@
   "scriber",
   "shipshape-cli",
   "unity-asset-decode",
-  "rsemu-dev-usb"
+  "rsemu-dev-usb",
+  "bynk"
 ]
