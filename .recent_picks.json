@@ -1,5 +1,4 @@
 [
-  "jmap-sharing-server",
   "zero-client",
   "tamias-driver",
   "geiserx_ts_peercapability",
@@ -28,5 +27,6 @@
   "shipshape-cli",
   "unity-asset-decode",
   "rsemu-dev-usb",
-  "bynk"
+  "bynk",
+  "koan-kit-web"
 ]

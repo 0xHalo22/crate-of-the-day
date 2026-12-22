@@ -1,19 +1,20 @@
-# crate of the day — 2026-12-21
+# crate of the day — 2026-12-22
 
-## [`bynk`](https://crates.io/crates/bynk) `v1.0.0-rc.26`
+## [`koan-kit-web`](https://crates.io/crates/koan-kit-web) `v0.27.0`
 
-> The Bynk developer driver: links the compiler in-process and orchestrates the Node toolchain (doctor, new, dev, deploy, check, fmt, test, explain).
+> The kōan kit for web as askama components wired for Datastar: buttons, fields, sheets, notices and the rest, drawn with the kit's own stylesheet, which the crate carries
 
 | | |
 |---|---|
-| **downloads** | 1,436 (529 in the last 90 days) |
-| **last updated** | 2026-12-21 |
-| **docs** | https://docs.rs/bynk |
-| **repository** | https://github.com/bynk-lang/bynk |
+| **downloads** | 1,821 (1,821 in the last 90 days) |
+| **last updated** | 2026-12-22 |
+| **docs** | https://docs.rs/koan-kit-web |
+| **repository** | https://github.com/radiosilence/koan |
+| **homepage** | https://kit.koan.rocks |
 
 ```toml
 [dependencies]
-bynk = "1.0.0-rc.26"
+koan-kit-web = "0.27.0"
 ```
 
-_picked at 2026-12-21T21:58:51+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-22T20:18:05+00:00 from the crates.io `recent-updates` feed_
