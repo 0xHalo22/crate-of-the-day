@@ -1,5 +1,4 @@
 [
-  "zero-client",
   "tamias-driver",
   "geiserx_ts_peercapability",
   "gpui-table-core",
@@ -28,5 +27,6 @@
   "unity-asset-decode",
   "rsemu-dev-usb",
   "bynk",
-  "koan-kit-web"
+  "koan-kit-web",
+  "mzd-protocol"
 ]
