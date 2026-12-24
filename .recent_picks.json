@@ -1,5 +1,4 @@
 [
-  "tamias-driver",
   "geiserx_ts_peercapability",
   "gpui-table-core",
   "aocl-sparse",
@@ -28,5 +27,6 @@
   "rsemu-dev-usb",
   "bynk",
   "koan-kit-web",
-  "mzd-protocol"
+  "mzd-protocol",
+  "gram-frame-cli"
 ]
