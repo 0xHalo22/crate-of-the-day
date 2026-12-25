@@ -1,20 +1,19 @@
-# crate of the day — 2026-12-24
+# crate of the day — 2026-12-25
 
-## [`gram-frame-cli`](https://crates.io/crates/gram-frame-cli) `v0.1.10`
+## [`bald-arm-be8`](https://crates.io/crates/bald-arm-be8) `v28.0.0`
 
-> The gram-frame command: check gram files and inspect their frames
+> External use not supported. This will break.
 
 | | |
 |---|---|
-| **downloads** | 108 (108 in the last 90 days) |
-| **last updated** | 2026-12-24 |
-| **docs** | https://docs.rs/gram-frame-cli |
-| **repository** | https://github.com/gram-data/gram-frame |
-| **homepage** | https://github.com/gram-data/gram-frame#readme |
+| **downloads** | 102 (102 in the last 90 days) |
+| **last updated** | 2026-12-25 |
+| **docs** | https://docs.rs/bald-arm-be8 |
+| **repository** | https://github.com/kevinheavey/bald |
 
 ```toml
 [dependencies]
-gram-frame-cli = "0.1.10"
+bald-arm-be8 = "28.0.0"
 ```
 
-_picked at 2026-12-24T19:52:43+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-25T19:40:46+00:00 from the crates.io `recent-updates` feed_

@@ -1,5 +1,4 @@
 [
-  "geiserx_ts_peercapability",
   "gpui-table-core",
   "aocl-sparse",
   "eoka-cli",
@@ -28,5 +27,6 @@
   "bynk",
   "koan-kit-web",
   "mzd-protocol",
-  "gram-frame-cli"
+  "gram-frame-cli",
+  "bald-arm-be8"
 ]
