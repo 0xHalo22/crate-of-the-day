@@ -1,5 +1,4 @@
 [
-  "gpui-table-core",
   "aocl-sparse",
   "eoka-cli",
   "egraph-core",
@@ -28,5 +27,6 @@
   "koan-kit-web",
   "mzd-protocol",
   "gram-frame-cli",
-  "bald-arm-be8"
+  "bald-arm-be8",
+  "knotrail"
 ]

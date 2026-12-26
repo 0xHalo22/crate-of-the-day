@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-25
+# crate of the day — 2026-12-26
 
-## [`bald-arm-be8`](https://crates.io/crates/bald-arm-be8) `v28.0.0`
+## [`knotrail`](https://crates.io/crates/knotrail) `v0.7.4`
 
-> External use not supported. This will break.
+> A persistent computational graph engine with ordered traversal
 
 | | |
 |---|---|
-| **downloads** | 102 (102 in the last 90 days) |
-| **last updated** | 2026-12-25 |
-| **docs** | https://docs.rs/bald-arm-be8 |
-| **repository** | https://github.com/kevinheavey/bald |
+| **downloads** | 118 (118 in the last 90 days) |
+| **last updated** | 2026-12-26 |
+| **docs** | https://docs.rs/knotrail |
+| **repository** | https://github.com/chrishayuk/knotrail |
 
 ```toml
 [dependencies]
-bald-arm-be8 = "28.0.0"
+knotrail = "0.7.4"
 ```
 
-_picked at 2026-12-25T19:40:46+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-26T18:43:11+00:00 from the crates.io `recent-updates` feed_
