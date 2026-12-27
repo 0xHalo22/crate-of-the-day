@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-26
+# crate of the day — 2026-12-27
 
-## [`knotrail`](https://crates.io/crates/knotrail) `v0.7.4`
+## [`stripe-pay-client`](https://crates.io/crates/stripe-pay-client) `v17.105.0`
 
-> A persistent computational graph engine with ordered traversal
+> WebAssembly client for the Stripe payment SDK: renders Stripe payment element configuration and forwards it to the server transport.
 
 | | |
 |---|---|
-| **downloads** | 118 (118 in the last 90 days) |
-| **last updated** | 2026-12-26 |
-| **docs** | https://docs.rs/knotrail |
-| **repository** | https://github.com/chrishayuk/knotrail |
+| **downloads** | 278 (278 in the last 90 days) |
+| **last updated** | 2026-12-27 |
+| **docs** | https://docs.rs/stripe-pay-client |
+| **repository** | https://github.com/crates-dev/ctares |
 
 ```toml
 [dependencies]
-knotrail = "0.7.4"
+stripe-pay-client = "17.105.0"
 ```
 
-_picked at 2026-12-26T18:43:11+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-27T18:46:23+00:00 from the crates.io `recent-updates` feed_

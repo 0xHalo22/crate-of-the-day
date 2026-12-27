@@ -1,5 +1,4 @@
 [
-  "aocl-sparse",
   "eoka-cli",
   "egraph-core",
   "bern-target-api",
@@ -28,5 +27,6 @@
   "mzd-protocol",
   "gram-frame-cli",
   "bald-arm-be8",
-  "knotrail"
+  "knotrail",
+  "stripe-pay-client"
 ]
