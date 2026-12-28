@@ -1,5 +1,4 @@
 [
-  "eoka-cli",
   "egraph-core",
   "bern-target-api",
   "litz-esp32s3",
@@ -28,5 +27,6 @@
   "gram-frame-cli",
   "bald-arm-be8",
   "knotrail",
-  "stripe-pay-client"
+  "stripe-pay-client",
+  "dekopon-process"
 ]

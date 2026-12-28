@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-27
+# crate of the day — 2026-12-28
 
-## [`stripe-pay-client`](https://crates.io/crates/stripe-pay-client) `v17.105.0`
+## [`dekopon-process`](https://crates.io/crates/dekopon-process) `v0.192.0`
 
-> WebAssembly client for the Stripe payment SDK: renders Stripe payment element configuration and forwards it to the server transport.
+> Script-tree budgets, cancellation, pipes, job vocabulary and exit codes for Dekopon frontends
 
 | | |
 |---|---|
-| **downloads** | 278 (278 in the last 90 days) |
-| **last updated** | 2026-12-27 |
-| **docs** | https://docs.rs/stripe-pay-client |
-| **repository** | https://github.com/crates-dev/ctares |
+| **downloads** | 3,770 (3,326 in the last 90 days) |
+| **last updated** | 2026-12-28 |
+| **docs** | https://docs.rs/dekopon-process |
+| **repository** | https://github.com/dekopon-agents/dekopon |
 
 ```toml
 [dependencies]
-stripe-pay-client = "17.105.0"
+dekopon-process = "0.192.0"
 ```
 
-_picked at 2026-12-27T18:46:23+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-28T23:42:32+00:00 from the crates.io `recent-updates` feed_
