@@ -1,5 +1,4 @@
 [
-  "egraph-core",
   "bern-target-api",
   "litz-esp32s3",
   "reallyme-platform",
@@ -28,5 +27,6 @@
   "bald-arm-be8",
   "knotrail",
   "stripe-pay-client",
-  "dekopon-process"
+  "dekopon-process",
+  "reticle-tauri"
 ]

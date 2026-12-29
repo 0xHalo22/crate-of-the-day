@@ -1,19 +1,20 @@
-# crate of the day — 2026-12-28
+# crate of the day — 2026-12-29
 
-## [`dekopon-process`](https://crates.io/crates/dekopon-process) `v0.192.0`
+## [`reticle-tauri`](https://crates.io/crates/reticle-tauri) `v4.4.2`
 
-> Script-tree budgets, cancellation, pipes, job vocabulary and exit codes for Dekopon frontends
+> Reticle screenshots and headless mode for a Tauri app
 
 | | |
 |---|---|
-| **downloads** | 3,770 (3,326 in the last 90 days) |
-| **last updated** | 2026-12-28 |
-| **docs** | https://docs.rs/dekopon-process |
-| **repository** | https://github.com/dekopon-agents/dekopon |
+| **downloads** | 401 (273 in the last 90 days) |
+| **last updated** | 2026-12-29 |
+| **docs** | https://docs.rs/reticle-tauri |
+| **repository** | https://github.com/reticlehq/reticle |
+| **homepage** | https://reticle.dev |
 
 ```toml
 [dependencies]
-dekopon-process = "0.192.0"
+reticle-tauri = "4.4.2"
 ```
 
-_picked at 2026-12-28T23:42:32+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-29T21:07:02+00:00 from the crates.io `recent-updates` feed_
