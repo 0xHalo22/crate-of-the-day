@@ -1,5 +1,4 @@
 [
-  "bern-target-api",
   "litz-esp32s3",
   "reallyme-platform",
   "rmut-egui",
@@ -28,5 +27,6 @@
   "knotrail",
   "stripe-pay-client",
   "dekopon-process",
-  "reticle-tauri"
+  "reticle-tauri",
+  "dekopon-capability"
 ]
