@@ -1,19 +1,19 @@
-# crate of the day — 2026-12-30
+# crate of the day — 2026-12-31
 
-## [`dekopon-capability`](https://crates.io/crates/dekopon-capability) `v0.253.0`
+## [`rc-s3`](https://crates.io/crates/rc-s3) `v0.1.41`
 
-> Capability metadata and authorization-state types for Dekopon
+> S3 SDK adapter for rustfs-cli
 
 | | |
 |---|---|
-| **downloads** | 13,905 (11,335 in the last 90 days) |
-| **last updated** | 2026-12-30 |
-| **docs** | https://docs.rs/dekopon-capability |
-| **repository** | https://github.com/dekopon-agents/dekopon |
+| **downloads** | 5,293 (2,781 in the last 90 days) |
+| **last updated** | 2026-12-31 |
+| **docs** | https://docs.rs/rc-s3 |
+| **repository** | https://github.com/rustfs/cli |
 
 ```toml
 [dependencies]
-dekopon-capability = "0.253.0"
+rc-s3 = "0.1.41"
 ```
 
-_picked at 2026-12-30T20:38:05+00:00 from the crates.io `recent-updates` feed_
+_picked at 2026-12-31T20:50:19+00:00 from the crates.io `recent-updates` feed_

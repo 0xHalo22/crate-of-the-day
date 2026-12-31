@@ -1,5 +1,4 @@
 [
-  "litz-esp32s3",
   "reallyme-platform",
   "rmut-egui",
   "ifc-lite-core",
@@ -28,5 +27,6 @@
   "stripe-pay-client",
   "dekopon-process",
   "reticle-tauri",
-  "dekopon-capability"
+  "dekopon-capability",
+  "rc-s3"
 ]
