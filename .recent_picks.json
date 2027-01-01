@@ -1,5 +1,4 @@
 [
-  "reallyme-platform",
   "rmut-egui",
   "ifc-lite-core",
   "dekopon-brokerd",
@@ -28,5 +27,6 @@
   "dekopon-process",
   "reticle-tauri",
   "dekopon-capability",
-  "rc-s3"
+  "rc-s3",
+  "oxideav-sysaudio"
 ]
