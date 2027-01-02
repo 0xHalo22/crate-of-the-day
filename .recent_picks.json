@@ -1,5 +1,4 @@
 [
-  "rmut-egui",
   "ifc-lite-core",
   "dekopon-brokerd",
   "disarm",
@@ -28,5 +27,6 @@
   "reticle-tauri",
   "dekopon-capability",
   "rc-s3",
-  "oxideav-sysaudio"
+  "oxideav-sysaudio",
+  "harn-provider-catalog"
 ]
